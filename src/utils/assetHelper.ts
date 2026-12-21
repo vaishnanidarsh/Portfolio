@@ -1,6 +1,6 @@
 /**
  * Helper to safely resolve asset URLs with the Vite base path
- * for both local dev ('/') and GitHub Pages ('/portfolio1/').
+ * for both local dev ('/') and GitHub Pages ('/Portfolio/').
  */
 
 export function getAssetUrl(path: string): string {
